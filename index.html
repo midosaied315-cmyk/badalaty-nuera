@@ -408,7 +408,7 @@ $('#imf').onchange=async ev=>{
 };
 
 /* ---- حساب وتسجيل دخول + حفظ سحابي (Firebase) ---- */
-const FB={apiKey:'',authDomain:'',projectId:'',appId:''}; // الصق إعدادات Firebase هنا
+const FB={apiKey:'AIzaSyDIs1T_f0WTx322a1fabkmfJUJl6J68ut4',authDomain:'badalaty.firebaseapp.com',projectId:'badalaty',appId:'1:57037525891:web:42bdc2f57b0886c0625cb6'};هنا
 let fa=null,fd=null,fRef=null,fUn=null,fFirst=true,pt=0,lc='';
 const bc=document.body.classList,auM=t=>{$('#aum').textContent=t};
 const em=c=>({'auth/invalid-email':'الإيميل مش مظبوط.','auth/missing-password':'اكتب كلمة السر.','auth/weak-password':'كلمة السر ضعيفة، خليها 6 حروف على الأقل.','auth/email-already-in-use':'الإيميل ده متسجّل قبل كده، جرّب دخول.','auth/invalid-credential':'الإيميل أو كلمة السر غلط.','auth/user-not-found':'الإيميل أو كلمة السر غلط.','auth/wrong-password':'الإيميل أو كلمة السر غلط.','auth/network-request-failed':'مفيش نت، جرّب تاني.','auth/too-many-requests':'محاولات كتير، استنى شوية.','auth/popup-closed-by-user':'','auth/cancelled-popup-request':''})[c]??'حصلت مشكلة، جرّب تاني.';
